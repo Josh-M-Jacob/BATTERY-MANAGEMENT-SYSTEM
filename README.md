@@ -1,4 +1,4 @@
-#Battery Management System
+# Battery Management System
 
 Arduino Uno based pack-level monitoring and protection for a 2S 18650 Li-ion battery (6.0 V to 8.4 V).
 
